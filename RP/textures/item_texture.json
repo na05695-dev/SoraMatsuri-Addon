@@ -1,0 +1,18 @@
+{
+ "resource_pack_name": "soramatsuri",
+ "texture_name": "atlas.items",
+ "texture_data": {
+  "sm_oni_head": {
+   "textures": "textures/items/oni_head"
+  },
+  "sm_oni_chest": {
+   "textures": "textures/items/oni_chest"
+  },
+  "sm_oni_legs": {
+   "textures": "textures/items/oni_legs"
+  },
+  "sm_oni_feet": {
+   "textures": "textures/items/oni_feet"
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.sm_pet": {
+      "arrays": {
+        "textures": {
+          "Array.tex": [
+            "Texture.slime",
+            "Texture.bee",
+            "Texture.penguin",
+            "Texture.ghost",
+            "Texture.dragon",
+            "Texture.robot",
+            "Texture.cat",
+            "Texture.bunny",
+            "Texture.chick",
+            "Texture.owl",
+            "Texture.v_kart",
+            "Texture.v_hover",
+            "Texture.v_ufo",
+            "Texture.v_duck",
+            "Texture.v_rocket",
+            "Texture.v_carpet",
+            "Texture.v_cloud",
+            "Texture.v_broom"
+          ]
+        },
+        "geometries": {
+          "Array.geo": [
+            "Geometry.slime",
+            "Geometry.bee",
+            "Geometry.penguin",
+            "Geometry.ghost",
+            "Geometry.dragon",
+            "Geometry.robot",
+            "Geometry.cat",
+            "Geometry.bunny",
+            "Geometry.chick",
+            "Geometry.owl",
+            "Geometry.v_kart",
+            "Geometry.v_hover",
+            "Geometry.v_ufo",
+            "Geometry.v_duck",
+            "Geometry.v_rocket",
+            "Geometry.v_carpet",
+            "Geometry.v_cloud",
+            "Geometry.v_broom"
+          ]
+        }
+      },
+      "geometry": "Array.geo[query.variant]",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Array.tex[query.variant]"
+      ]
+    }
+  }
+}

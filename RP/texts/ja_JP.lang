@@ -1,0 +1,9 @@
+entity.soramatsuri:bot.name=ボット
+entity.soramatsuri:text.name=テキスト
+pack.name=そらまつり ミニゲーム RP
+pack.description=空に浮かぶ島のミニゲーム集
+entity.soramatsuri:pickup.name=アイテム
+entity.soramatsuri:pet.name=ペット
+entity.soramatsuri:vehicle.name=乗り物
+entity.soramatsuri:vehicle_model.name=乗り物
+action.hint.exit.soramatsuri:vehicle=スニークで降りる

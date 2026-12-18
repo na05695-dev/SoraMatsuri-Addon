@@ -1,0 +1,9 @@
+entity.soramatsuri:bot.name=Bot
+entity.soramatsuri:text.name=Text
+pack.name=SoraMatsuri MiniGames RP
+pack.description=Sky island minigames
+entity.soramatsuri:pickup.name=Pickup
+entity.soramatsuri:pet.name=Pet
+entity.soramatsuri:vehicle.name=Vehicle
+entity.soramatsuri:vehicle_model.name=Vehicle
+action.hint.exit.soramatsuri:vehicle=Sneak to get off

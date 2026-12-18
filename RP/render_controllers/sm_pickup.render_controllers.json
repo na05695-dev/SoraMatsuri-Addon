@@ -1,0 +1,62 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.sm_pickup": {
+      "arrays": {
+        "geometries": {
+          "Array.geo": [
+            "Geometry.coin",
+            "Geometry.bigcoin",
+            "Geometry.x2",
+            "Geometry.ingot",
+            "Geometry.x4",
+            "Geometry.x5",
+            "Geometry.x6",
+            "Geometry.x7",
+            "Geometry.x8",
+            "Geometry.x9",
+            "Geometry.x10",
+            "Geometry.x11",
+            "Geometry.x12",
+            "Geometry.x13",
+            "Geometry.x14",
+            "Geometry.x15",
+            "Geometry.x16",
+            "Geometry.x17"
+          ]
+        },
+        "textures": {
+          "Array.tex": [
+            "Texture.c3d",
+            "Texture.b3d",
+            "Texture.x2",
+            "Texture.c3d",
+            "Texture.x4",
+            "Texture.x5",
+            "Texture.x6",
+            "Texture.x7",
+            "Texture.x8",
+            "Texture.x9",
+            "Texture.x10",
+            "Texture.x11",
+            "Texture.x12",
+            "Texture.x13",
+            "Texture.x14",
+            "Texture.x15",
+            "Texture.x16",
+            "Texture.x17"
+          ]
+        }
+      },
+      "geometry": "Array.geo[query.variant]",
+      "materials": [
+        {
+          "*": "Material.default"
+        }
+      ],
+      "textures": [
+        "Array.tex[query.variant]"
+      ]
+    }
+  }
+}

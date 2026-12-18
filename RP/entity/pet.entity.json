@@ -1,0 +1,66 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "soramatsuri:pet",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "slime": "textures/entity/sm_pet/slime",
+        "bee": "textures/entity/sm_pet/bee",
+        "penguin": "textures/entity/sm_pet/penguin",
+        "ghost": "textures/entity/sm_pet/ghost",
+        "dragon": "textures/entity/sm_pet/dragon",
+        "robot": "textures/entity/sm_pet/robot",
+        "cat": "textures/entity/sm_pet/cat",
+        "bunny": "textures/entity/sm_pet/bunny",
+        "chick": "textures/entity/sm_pet/chick",
+        "owl": "textures/entity/sm_pet/owl",
+        "v_kart": "textures/entity/sm_vehicle/kart",
+        "v_hover": "textures/entity/sm_vehicle/hover",
+        "v_ufo": "textures/entity/sm_vehicle/ufo",
+        "v_duck": "textures/entity/sm_vehicle/duck",
+        "v_rocket": "textures/entity/sm_vehicle/rocket",
+        "v_carpet": "textures/entity/sm_vehicle/carpet",
+        "v_cloud": "textures/entity/sm_vehicle/cloud",
+        "v_broom": "textures/entity/sm_vehicle/broom"
+      },
+      "geometry": {
+        "slime": "geometry.sm_pet_slime",
+        "bee": "geometry.sm_pet_bee",
+        "penguin": "geometry.sm_pet_penguin",
+        "ghost": "geometry.sm_pet_ghost",
+        "dragon": "geometry.sm_pet_dragon",
+        "robot": "geometry.sm_pet_robot",
+        "cat": "geometry.sm_pet_cat",
+        "bunny": "geometry.sm_pet_bunny",
+        "chick": "geometry.sm_pet_chick",
+        "owl": "geometry.sm_pet_owl",
+        "v_kart": "geometry.sm_vehicle_kart",
+        "v_hover": "geometry.sm_vehicle_hover",
+        "v_ufo": "geometry.sm_vehicle_ufo",
+        "v_duck": "geometry.sm_vehicle_duck",
+        "v_rocket": "geometry.sm_vehicle_rocket",
+        "v_carpet": "geometry.sm_vehicle_carpet",
+        "v_cloud": "geometry.sm_vehicle_cloud",
+        "v_broom": "geometry.sm_vehicle_broom"
+      },
+      "animations": {
+        "move": "animation.sm_pet.move"
+      },
+      "scripts": {
+        "pre_animation": [
+          "v.fly = q.variant == 1 || q.variant == 3 || q.variant == 4 || q.variant == 9;",
+          "v.veh = q.variant >= 10;"
+        ],
+        "animate": [
+          "move"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.sm_pet"
+      ]
+    }
+  }
+}

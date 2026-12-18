@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "§b§lそらまつり §r§fミニゲーム §7RP",
+    "description": "V1 — 空に浮かぶ島のミニゲーム集（13ゲーム・107マップ・Bot対戦）",
+    "uuid": "27489a8a-3498-4106-a89a-e97b4e6bc3b4",
+    "version": [
+      2,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      50
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "2f6356d8-cf0f-4e9c-896e-741d477951bb",
+      "version": [
+        2,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "473683e9-a240-47f2-b900-c276c5977477",
+      "version": [
+        2,
+        0,
+        0
+      ]
+    }
+  ]
+}

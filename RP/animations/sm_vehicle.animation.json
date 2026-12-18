@@ -1,0 +1,50 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.sm_vehicle.move": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "q.variant == 1 ? 2 + math.sin(q.anim_time * 200) * 1 : (q.variant == 2 ? 3 + math.sin(q.anim_time * 150) * 1.5 : (q.variant == 3 ? math.sin(q.anim_time * 120) * 0.6 : 0))",
+            0
+          ],
+          "rotation": [
+            "q.variant == 3 ? math.sin(q.anim_time * 120) * 4 : 0",
+            0,
+            "q.variant == 1 ? math.sin(q.anim_time * 90) * 3 : 0"
+          ]
+        },
+        "spin": {
+          "rotation": [
+            0,
+            "q.anim_time * 180",
+            0
+          ]
+        },
+        "wheel_f": {
+          "rotation": [
+            "q.modified_distance_moved * 60",
+            0,
+            0
+          ]
+        },
+        "wheel_b": {
+          "rotation": [
+            "q.modified_distance_moved * 60",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "math.sin(q.anim_time * 120) * 6",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

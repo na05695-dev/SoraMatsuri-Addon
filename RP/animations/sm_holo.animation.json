@@ -1,0 +1,31 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.sm_holo.spin": {
+   "loop": true,
+   "bones": {
+    "root": {
+     "position": [
+      0,
+      "math.sin(q.anim_time * 90) * 1.2",
+      0
+     ]
+    },
+    "gem": {
+     "rotation": [
+      0,
+      "q.anim_time * 60",
+      0
+     ]
+    },
+    "ring": {
+     "rotation": [
+      0,
+      "-q.anim_time * 40",
+      0
+     ]
+    }
+   }
+  }
+ }
+}

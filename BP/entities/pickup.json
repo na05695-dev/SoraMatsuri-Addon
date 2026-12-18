@@ -1,0 +1,816 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "soramatsuri:pickup",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "sm:v0": {
+        "minecraft:variant": {
+          "value": 0
+        },
+        "minecraft:scale": {
+          "value": 1.9
+        }
+      },
+      "sm:v1": {
+        "minecraft:variant": {
+          "value": 1
+        },
+        "minecraft:scale": {
+          "value": 2.5
+        }
+      },
+      "sm:v2": {
+        "minecraft:variant": {
+          "value": 2
+        },
+        "minecraft:scale": {
+          "value": 1.5
+        }
+      },
+      "sm:v3": {
+        "minecraft:variant": {
+          "value": 3
+        },
+        "minecraft:scale": {
+          "value": 1.5
+        }
+      },
+      "sm:v4": {
+        "minecraft:variant": {
+          "value": 4
+        },
+        "minecraft:scale": {
+          "value": 1.5
+        }
+      },
+      "sm:v5": {
+        "minecraft:variant": {
+          "value": 5
+        },
+        "minecraft:scale": {
+          "value": 1.5
+        }
+      },
+      "sm:v6": {
+        "minecraft:variant": {
+          "value": 6
+        },
+        "minecraft:scale": {
+          "value": 1.5
+        }
+      },
+      "sm:v7": {
+        "minecraft:variant": {
+          "value": 7
+        },
+        "minecraft:scale": {
+          "value": 1.5
+        }
+      },
+      "sm:v8": {
+        "minecraft:variant": {
+          "value": 8
+        },
+        "minecraft:scale": {
+          "value": 1.5
+        }
+      },
+      "sm:v9": {
+        "minecraft:variant": {
+          "value": 9
+        },
+        "minecraft:scale": {
+          "value": 1.5
+        }
+      },
+      "sm:v10": {
+        "minecraft:variant": {
+          "value": 10
+        },
+        "minecraft:scale": {
+          "value": 1.8
+        }
+      },
+      "sm:v11": {
+        "minecraft:variant": {
+          "value": 11
+        },
+        "minecraft:scale": {
+          "value": 1.6
+        }
+      },
+      "sm:v12": {
+        "minecraft:variant": {
+          "value": 12
+        },
+        "minecraft:scale": {
+          "value": 2.6
+        }
+      },
+      "sm:v13": {
+        "minecraft:variant": {
+          "value": 13
+        },
+        "minecraft:scale": {
+          "value": 2.6
+        }
+      },
+      "sm:v14": {
+        "minecraft:variant": {
+          "value": 14
+        },
+        "minecraft:scale": {
+          "value": 2.6
+        }
+      },
+      "sm:v15": {
+        "minecraft:variant": {
+          "value": 15
+        },
+        "minecraft:scale": {
+          "value": 2.6
+        }
+      },
+      "sm:v16": {
+        "minecraft:variant": {
+          "value": 16
+        },
+        "minecraft:scale": {
+          "value": 2.6
+        }
+      },
+      "sm:v17": {
+        "minecraft:variant": {
+          "value": 17
+        },
+        "minecraft:scale": {
+          "value": 2.6
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "sm_pickup"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.01,
+        "height": 0.01
+      },
+      "minecraft:health": {
+        "value": 1,
+        "max": 1
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": false
+          }
+        ]
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": false
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1
+      },
+      "minecraft:nameable": {
+        "always_show": true,
+        "allow_name_tag_renaming": false
+      },
+      "minecraft:fire_immune": true,
+      "minecraft:variant": {
+        "value": 0
+      },
+      "minecraft:scale": {
+        "value": 1.5
+      }
+    },
+    "events": {
+      "sm:v0": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v0"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v1": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v1"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v2": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v2"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v3": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v3"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v4": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v4"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v5": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v5"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v6": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v6"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v7": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v7"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v8": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v8"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v9": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v9"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v10": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v10"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v11": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v11"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v12": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v12"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v13": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v13"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v14": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v15",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v14"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v15": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v16",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v15"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v16": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v17"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v16"
+              ]
+            }
+          }
+        ]
+      },
+      "sm:v17": {
+        "sequence": [
+          {
+            "remove": {
+              "component_groups": [
+                "sm:v0",
+                "sm:v1",
+                "sm:v2",
+                "sm:v3",
+                "sm:v4",
+                "sm:v5",
+                "sm:v6",
+                "sm:v7",
+                "sm:v8",
+                "sm:v9",
+                "sm:v10",
+                "sm:v11",
+                "sm:v12",
+                "sm:v13",
+                "sm:v14",
+                "sm:v15",
+                "sm:v16"
+              ]
+            }
+          },
+          {
+            "add": {
+              "component_groups": [
+                "sm:v17"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

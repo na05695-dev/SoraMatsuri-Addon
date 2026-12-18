@@ -1,0 +1,61 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "soramatsuri:bot",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "s0": "textures/entity/sm_bot/s0",
+        "s1": "textures/entity/sm_bot/s1",
+        "s2": "textures/entity/sm_bot/s2",
+        "s3": "textures/entity/sm_bot/s3",
+        "s4": "textures/entity/sm_bot/s4",
+        "s5": "textures/entity/sm_bot/s5",
+        "s6": "textures/entity/sm_bot/s6",
+        "s7": "textures/entity/sm_bot/s7",
+        "s8": "textures/entity/sm_bot/s8"
+      },
+      "geometry": {
+        "default": "geometry.humanoid.custom"
+      },
+      "animations": {
+        "base_pose": "animation.humanoid.base_pose",
+        "look_at_target": "animation.humanoid.look_at_target.default",
+        "bob": "animation.humanoid.bob",
+        "attack": "animation.humanoid.attack.rotations",
+        "bot_walk": "animation.sm_bot.walk",
+        "bot_air": "animation.sm_bot.air"
+      },
+      "scripts": {
+        "initialize": [
+          "variable.walk_amt = 0.0;",
+          "variable.phase = 0.0;"
+        ],
+        "pre_animation": [
+          "variable.pd = math.sqrt(query.position_delta(0) * query.position_delta(0) + query.position_delta(2) * query.position_delta(2)) / math.max(query.delta_time, 0.005);",
+          "variable.mps = math.min(6.0, math.max(query.ground_speed, variable.pd));",
+          "variable.spd = math.clamp((variable.mps - 0.3) / 3.0, 0.0, 1.0);",
+          "variable.walk_amt = math.lerp(variable.walk_amt, variable.spd, math.min(1.0, query.delta_time * 10.0));",
+          "variable.phase = math.mod(variable.phase + query.delta_time * math.max(variable.mps, 1.5) * 220.0, 360.0);",
+          "variable.swing = math.cos(variable.phase) * variable.walk_amt;",
+          "variable.attack_time = 0.0;"
+        ],
+        "animate": [
+          "base_pose",
+          "look_at_target",
+          "bob",
+          "bot_walk",
+          {
+            "bot_air": "!query.is_on_ground"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.sm_bot"
+      ],
+      "enable_attachables": false
+    }
+  }
+}

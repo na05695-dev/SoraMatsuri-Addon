@@ -1,0 +1,61 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "soramatsuri:pickup",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "c3d": "textures/entity/sm_pickup/coin3d",
+        "b3d": "textures/entity/sm_pickup/bigcoin3d",
+        "x2": "textures/entity/sm_pickup/x2",
+        "x4": "textures/entity/sm_pickup/x4",
+        "x5": "textures/entity/sm_pickup/x5",
+        "x6": "textures/entity/sm_pickup/x6",
+        "x7": "textures/entity/sm_pickup/x7",
+        "x8": "textures/entity/sm_pickup/x8",
+        "x9": "textures/entity/sm_pickup/x9",
+        "x10": "textures/entity/sm_pickup/x10",
+        "x11": "textures/entity/sm_pickup/x11",
+        "x12": "textures/entity/sm_pickup/x12",
+        "x13": "textures/entity/sm_pickup/x13",
+        "x14": "textures/entity/sm_pickup/x14",
+        "x15": "textures/entity/sm_pickup/x15",
+        "x16": "textures/entity/sm_pickup/x16",
+        "x17": "textures/entity/sm_pickup/x17"
+      },
+      "geometry": {
+        "coin": "geometry.sm_coin3d",
+        "bigcoin": "geometry.sm_bigcoin3d",
+        "ingot": "geometry.sm_ingot3d",
+        "x2": "geometry.sm_px2",
+        "x4": "geometry.sm_px4",
+        "x5": "geometry.sm_px5",
+        "x6": "geometry.sm_px6",
+        "x7": "geometry.sm_px7",
+        "x8": "geometry.sm_px8",
+        "x9": "geometry.sm_px9",
+        "x10": "geometry.sm_px10",
+        "x11": "geometry.sm_px11",
+        "x12": "geometry.sm_px12",
+        "x13": "geometry.sm_px13",
+        "x14": "geometry.sm_px14",
+        "x15": "geometry.sm_px15",
+        "x16": "geometry.sm_px16",
+        "x17": "geometry.sm_px17"
+      },
+      "animations": {
+        "spin": "animation.sm_pickup.spin"
+      },
+      "scripts": {
+        "animate": [
+          "spin"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.sm_pickup"
+      ]
+    }
+  }
+}

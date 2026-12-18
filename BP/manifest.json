@@ -1,0 +1,58 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "§b§lそらまつり §r§fミニゲーム §7BP",
+    "description": "V1 — 空に浮かぶ島のミニゲーム集（13ゲーム・107マップ・Bot対戦）",
+    "uuid": "473683e9-a240-47f2-b900-c276c5977477",
+    "version": [
+      2,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      50
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "3c9be61f-ff5d-4919-9c03-41beeabf97d5",
+      "version": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "dfd7d311-137e-4215-87ef-87a5e642babb",
+      "entry": "scripts/main.js",
+      "version": [
+        2,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.16.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "1.3.0"
+    },
+    {
+      "uuid": "27489a8a-3498-4106-a89a-e97b4e6bc3b4",
+      "version": [
+        2,
+        0,
+        0
+      ]
+    }
+  ]
+}
