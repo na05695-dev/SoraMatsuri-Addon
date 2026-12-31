@@ -4,4 +4,4 @@
 注:このソースコードはv1.0.0です
 https://github.com/na05695-dev/SoraMatsuri-Addon/releases/tag/v1.0.1
 ↑これDLして展開して見てね
--# めんどくさいから更新してないだけです
+※めんどくさいから更新してないだけです
